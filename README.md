@@ -1,29 +1,25 @@
-# مصاريفك — Masareefak
+# Masareefak — مصاريفك
 
-تطبيق ويب مفتوح المصدر لإدارة المصاريف الشخصية والمحافظ المتعددة بالريال السعودي ويعمل بدون إنترنت (Offline-first).
+An open-source, offline-first personal expense tracker supporting Saudi Riyal (SAR) and multiple wallets.
 
-[صفحة التطبيق](https://abdulrhmanpromax.github.io/#masareefak) · [الإبلاغ عن مشكلة](https://github.com/abdulrhmanpromax/Masareefak/issues)
-
----
-
-## المميزات الرئيسية
-
-- **إدارة المصاريف والدخل:** تتبع مصاريفك اليومية والشهرية بسهولة ووضوح.
-- **محافظ متعددة:** تنظيم الأموال على أكثر من محفظة وحساب بالريال السعودي.
-- **يعمل بدون إنترنت:** مصمم للعمل محلياً وحفظ بياناتك بسرعة.
-- **واجهة عصرية متجاوبة:** مبنية بـ React وTailwind CSS مع حركات سلسة (`motion`).
+[Website](https://abdulrhmanpromax.github.io/#masareefak) · [Report an Issue](https://github.com/abdulrhmanpromax/Masareefak/issues) · [العربية](#العربية)
 
 ---
 
-## التقنيات المستخدمة
+## Features
 
-- **الواجهة الأمامية:** React 19 + TypeScript + Vite
-- **التصميم:** Tailwind CSS + Lucide Icons
-- **الحركات:** Motion
+- **Expense & Income Tracking:** Log and review daily and monthly transactions effortlessly.
+- **Multiple Wallets:** Organize balances across multiple wallets in Saudi Riyal (SAR).
+- **Offline-First:** Designed to work fast locally without requiring an internet connection.
+- **Modern Responsive UI:** Built with React, Tailwind CSS, and smooth Motion animations.
 
----
+## Tech Stack
 
-## التشغيل المحلي
+- **Frontend:** React 19, TypeScript, Vite
+- **Styling & Icons:** Tailwind CSS, Lucide Icons
+- **Animations:** Motion
+
+## Local Development
 
 ```bash
 git clone https://github.com/abdulrhmanpromax/Masareefak.git
@@ -32,21 +28,32 @@ npm install
 npm run dev
 ```
 
-ولبناء نسخة الإنتاج:
+For a production build:
 
 ```bash
 npm run build
 npm run preview
 ```
 
+## Contributing
+
+Contributions are welcome! Open an [Issue](https://github.com/abdulrhmanpromax/Masareefak/issues) or submit a Pull Request.
+
+## License
+
+This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+
 ---
 
-## المساهمة (Contributing)
+<div dir="rtl" id="العربية">
 
-المساهمات مرحب بها! افتح [Issue](https://github.com/abdulrhmanpromax/Masareefak/issues) أو أرسل Pull Request لتطوير ميزات جديدة أو إصلاح أخطاء.
+## العربية
 
----
+تطبيق ويب مفتوح المصدر لإدارة المصاريف الشخصية والمحافظ المتعددة بالريال السعودي ويعمل بدون إنترنت.
 
-## الترخيص (License)
+- **المميزات:** تتبع المصاريف والدخل، دعم عدة محافظ، عمل سريع بدون إنترنت، وواجهة متجاوبة حديثة.
+- **التقنيات:** React 19 وTypeScript وVite وTailwind CSS.
+- **التشغيل المحلي:** نفّذ `npm install` ثم `npm run dev`.
+- **الترخيص:** مرخّص بموجب [رخصة MIT](LICENSE).
 
-هذا المشروع مرخّص بموجب **رخصة MIT** — راجع ملف [LICENSE](LICENSE) لمزيد من التفاصيل.
+</div>
