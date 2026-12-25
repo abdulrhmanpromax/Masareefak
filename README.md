@@ -1,23 +1,31 @@
+<div align="center">
+
+<img src="https://abdulrhmanpromax.github.io/icons/masareefak.png" width="88" alt="Masareefak Icon" />
+
 # Masareefak — مصاريفك
 
-An open-source, offline-first personal expense tracker supporting Saudi Riyal (SAR) and multiple wallets.
+**Offline-first, privacy-focused personal expense & multi-wallet tracker tailored for Saudi Riyal (SAR)**
 
-[Website](https://abdulrhmanpromax.github.io/#masareefak) · [Report an Issue](https://github.com/abdulrhmanpromax/Masareefak/issues) · [العربية](#العربية)
+[![License: MIT](https://img.shields.io/badge/LICENSE-MIT-D4A017?style=for-the-badge&logo=opensourceinitiative&logoColor=0C1B3D)](LICENSE)
+![React 19](https://img.shields.io/badge/REACT_19-TYPESCRIPT-0C1B3D?style=for-the-badge&logo=react&logoColor=D4A017)
+![Offline](https://img.shields.io/badge/OFFLINE_APK-177_KB-111318?style=for-the-badge&logo=android&logoColor=D4A017)
+
+[Open Web App](https://abdulrhmanpromax.github.io/masareefak/) · [Download APK (177 KB)](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/masareefak-offline-v1.0.0/masareefak-offline-v1.0.0.apk) · [App Page](https://abdulrhmanpromax.github.io/#masareefak) · [العربية](#العربية)
+
+<br/>
+
+<img src="https://abdulrhmanpromax.github.io/screenshots/masareefak-web.jpg" alt="Masareefak Showcase" width="100%" />
+
+</div>
 
 ---
 
-## Features
+## Key Features
 
-- **Expense & Income Tracking:** Log and review daily and monthly transactions effortlessly.
-- **Multiple Wallets:** Organize balances across multiple wallets in Saudi Riyal (SAR).
-- **Offline-First:** Designed to work fast locally without requiring an internet connection.
-- **Modern Responsive UI:** Built with React, Tailwind CSS, and smooth Motion animations.
-
-## Tech Stack
-
-- **Frontend:** React 19, TypeScript, Vite
-- **Styling & Icons:** Tailwind CSS, Lucide Icons
-- **Animations:** Motion
+- **100% Offline & Private:** Zero accounts, zero tracking, zero internet permissions required — your financial records stay strictly on your device.
+- **Multi-Wallet SAR Tracking:** Track cash, cards, and savings wallets in Saudi Riyal with net worth, safe daily spending limits, and savings rate metrics.
+- **Ultra-Lightweight Delivery:** Available as an instant Web/PWA experience and a **177 KB** offline Android APK.
+- **Modern Responsive UI:** Built with React 19, TypeScript, Tailwind CSS v4, Lucide Icons, and Motion animations.
 
 ## Local Development
 
@@ -28,32 +36,36 @@ npm install
 npm run dev
 ```
 
-For a production build:
-
+For production builds:
 ```bash
 npm run build
 npm run preview
 ```
 
-## Contributing
-
-Contributions are welcome! Open an [Issue](https://github.com/abdulrhmanpromax/Masareefak/issues) or submit a Pull Request.
-
 ## License
 
-This project is licensed under the **MIT License** — see [LICENSE](LICENSE) for details.
+Licensed under the **MIT License** — see [LICENSE](LICENSE) and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
 <div dir="rtl" id="العربية">
 
-## العربية
+## العربية — مصاريفك
 
-تطبيق ويب مفتوح المصدر لإدارة المصاريف الشخصية والمحافظ المتعددة بالريال السعودي ويعمل بدون إنترنت.
+تطبيق مفتوح المصدر وسريع لإدارة المصاريف الشخصية والمحافظ المتعددة بالريال السعودي، يعمل **100% بدون إنترنت** وبدون تسجيل حساب أو إعلانات.
 
-- **المميزات:** تتبع المصاريف والدخل، دعم عدة محافظ، عمل سريع بدون إنترنت، وواجهة متجاوبة حديثة.
-- **التقنيات:** React 19 وTypeScript وVite وTailwind CSS.
-- **التشغيل المحلي:** نفّذ `npm install` ثم `npm run dev`.
-- **الترخيص:** مرخّص بموجب [رخصة MIT](LICENSE).
+- **المميزات:** متابعة الرصيد والدخل والمصروف اليومي، حساب صافي الثروة والحد اليومي الآمن ونسبة الادخار، ونسخة أندرويد فائقة الخفة بحجم **177 KB** فقط.
+- **الروابط:** [افتح نسخة الويب](https://abdulrhmanpromax.github.io/masareefak/) · [تحميل APK الخفيف](https://github.com/abdulrhmanpromax/abdulrhmanpromax.github.io/releases/download/masareefak-offline-v1.0.0/masareefak-offline-v1.0.0.apk).
+- **التشغيل المحلي:** `npm install` ثم `npm run dev`.
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/abdulrhmanpromax"><img src="https://abdulrhmanpromax.github.io/brand/wordmark.png" height="28" alt="Abdulrahman Al-Dharhani" /></a>
+
+<sub>Part of the <a href="https://abdulrhmanpromax.github.io">Abdulrahman Al-Dharhani</a> Open-Source Suite</sub>
 
 </div>
